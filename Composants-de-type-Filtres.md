@@ -1,6 +1,5 @@
-\\
 ** Interface **ClassFilter*
-{quote}
+
 ```
 package com.agf.reflect.collect;
 ...
