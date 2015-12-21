@@ -1,5 +1,3 @@
-\\
-
 Ajouter la dépendance suivante dans le fichier ```pom.xml``` du module :
 
 ```
