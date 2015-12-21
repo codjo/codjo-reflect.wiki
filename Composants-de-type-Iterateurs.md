@@ -1,6 +1,5 @@
-\\
 ** Classe **DirectoryIterator*
-{quote}
+
 ```
 package com.agf.reflect.collect;
 ...
@@ -15,4 +14,3 @@ Méthodes:
 |```public boolean **hasNext**()```| Idem interface ```java.util.Iterator```|
 |```public java.lang.Object **next**()```|Idem interface ```java.util.Iterator```|
 |```public void **remove**()```| Idem interface ```java.util.Iterator```|
-{quote}
