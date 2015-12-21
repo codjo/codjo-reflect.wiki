@@ -5,9 +5,9 @@ Le package ```reflect``` permet de rechercher un ensemble de classes ou de resso
 Ce package permet ainsi de rechercher un ensemble de classes en fitrant par package, par héritage ou par exclusion d'une classe. La recherche s'effectue en itérant sur un répértoire et/ou sur un jar. 
 
 Les classes de ce package sont répertoriées en 3 catégories:
-* Les [[collecteurs|codjo-reflect - Package collect - Composants de type Collecteurs]] : ils permettent de collecter dans le classpath ```ClassCollector```.
-* Les [[filtres|codjo-reflect - Package collect - Composants de type Filtres]] : ils permettent de trier les classes et implémentent l'interface ```ClassFilter```.
-* Les [[itérateurs|codjo-reflect - Composants de type Iterateurs]] : ils permettent de parcourir les classes dans un environnement donné (répertoire, jar). 
+* Les [[collecteurs|Composants de type Collecteurs]] : ils permettent de collecter dans le classpath ```ClassCollector```.
+* Les [[filtres|Composants de type Filtres]] : ils permettent de trier les classes et implémentent l'interface ```ClassFilter```.
+* Les [[itérateurs|Composants de type Iterateurs]] : ils permettent de parcourir les classes dans un environnement donné (répertoire, jar). 
 <br/><br/><br/>
 
 #### Exemple d'utilisation
